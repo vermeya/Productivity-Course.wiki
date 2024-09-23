@@ -2,7 +2,7 @@ Cross Environmental Compartment Analysis of Arctic Organisms and Potential Appli
 
 
 Welcome to my Mater's Project Wiki!
-This project aims to study the movement of DNA through the different arctic compartments (seafloor, water, air)/
+This project aims to study the movement of DNA through the different arctic compartments (seafloor, water, air)
 
 This project is being completed in the Steinke lab, with collaboration from the Hanner and Clair labs.
 
